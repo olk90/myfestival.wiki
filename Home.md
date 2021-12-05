@@ -6,4 +6,4 @@ This page will give a brief overview of the articles in this wiki.
 
 ## First steps
 
-[Registration](first_steps/Registration.md)
+[Registration](https://github.com/olk90/myfestival/wiki/Registration)
