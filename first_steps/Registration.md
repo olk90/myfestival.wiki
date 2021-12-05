@@ -2,7 +2,8 @@ To sign up as a new user you first have to open the login page. This page is
 most likely the link, the owner of the instance has sent you and looks like
 this:
 
-<img src="img/login_page.png">
+
+[[/images/first_steps/login_page.png]]
 
 The link *Click to Register!* directs you to the registration page which looks
 like on the screenshot below. In there you have to fill all four fields:
@@ -17,10 +18,10 @@ like on the screenshot below. In there you have to fill all four fields:
    manager of your choice is recommended!
 4. **Repeat Password:** Enter the same password again.
 
-<img src="img/registration_page.png">
+[[/images/first_steps/registration_page.png]]
 
 After the registration was successful, you are directed back to the login page
 and are ready to access your account. The first page you see after the login is
 the start page:
 
-<img src="img/start_page.png">
+[[/images/first_steps/start_page.png]]
