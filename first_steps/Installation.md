@@ -92,3 +92,15 @@ git push heroku deploy:main
 ```
 
 For further information please check out former mentioned [blogpost](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xviii-deployment-on-heroku).
+
+## First Login
+
+After the deployment succeeded the app will be available under the URL
+`https://<unique-name>.herokuapp.com/` (depending on the unique name chosen
+during the initialization).
+
+The Procfile triggers the creation of an inital admin account named `admin`. The
+initial password for this accound has been set in the environment variable
+`INITIAL_ADMIN_PW`. It is recommended, that you change this password immediately
+after the first login. The account's name might be changed as well. Find more
+information about that in the Account Management Guide (will be published soon).
