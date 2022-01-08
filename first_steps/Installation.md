@@ -1,0 +1,94 @@
+In general there are multiple ways to install *MyFestival* on a server. Detailed
+guides for deployment on Linux, Heroku and Docker are part of Miguel Grinberg's
+[Flask Mega-Tutorial](https://github.com/miguelgrinberg/microblog/):
+
+* Deployment on Linux: [Chapter 17](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)
+* Deployment on Heroku: [Chapter 18](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xviii-deployment-on-heroku)
+* Deployment on Docker Container: [Chapter 19](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xix-deployment-on-docker-containers)
+
+**If you want to deploy the app on your own Linux server please note, that using
+Postgres instead of MySQL is recommended!**
+
+This article focuses on the specific deployment details of *MyFestival* on
+Heroku. It is possible to connect your Heroku account directly with Github.
+However, since this is not mandatory, we will focus on deployment via the
+[Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
+
+## Git preparations
+
+First of all you need to set up the repository on the machine from which you are
+deploying the app:
+
+```sh
+git clone https://github.com/olk90/myfestival.git
+cd myfestival
+git checkout <tag>
+```
+
+The `<tag>` to check out is the version of the app, you want to deploy (s.
+current [releases](https://github.com/olk90/myfestival/releases)). It is
+recommended to deploy always the latest version!
+
+## Creating the app
+
+```sh
+heroku apps:create <unique-name> --region eu
+```
+
+The `<unique-name>` must be replaced with a unique name, since it will be part
+of the application's URL `https://<unique-name>.herokuapp.com/`. Also the
+`region` flag is optional, but if it was not set, the default region (US) will
+be used.
+
+## Postgres
+
+To use Postgres in Heroku you need to add the plugin first. This command will
+also set the environment variable `DATABASE_URL` which is needed by the
+application to access the database.
+
+```sh
+heroku addons:add heroku-postgresql:hobby-dev
+```
+
+As mentioned in Miguel's blog post, the database URL expected by SQL Alchemy has
+another prefix, than the one used by Heroku. Therefore you need to set a
+variable `PLATFORM` to the value `HEROKU`, so the prefix can be replaced by the
+app itself:
+
+```sh
+heroku config:set PLATFORM=HEROKU  
+```
+
+Setting this environment varaible will also configure the application's logger
+which is done in the blog post by setting  the variable `LOG_TO_STDOUT`!
+
+## Setting other environment variables
+
+The following code block contains all other environment variables necessary to
+run the application:
+
+```sh
+### initial password for the admin account. CHANGE IMMEDIATELY AFTER FIRST LOGIN!
+heroku config:set INITIAL_ADMIN_PW=<password_of_your_choice> 
+
+### run the flask commands from Procfile
+heroku config:set FLASK_APP=myfestival.py
+```
+
+## Deployment
+
+During preparations a specific version tag has been checked out from the
+repository. In order to deploy the app, the repository must be on a branch,
+which is created by the following command:
+
+```sh
+git checkout -b deploy
+```
+
+After that the change must be pushed to Heroku by exectuting
+
+```sh
+git push heroku deploy:main
+```
+
+For further information please check out former mentioned [blogpost](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xviii-deployment-on-heroku).
