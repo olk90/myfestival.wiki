@@ -29,18 +29,35 @@ The `<tag>` to check out is the version of the app, you want to deploy (s.
 current [releases](https://github.com/olk90/myfestival/releases)). It is
 recommended to deploy always the latest version!
 
-## Creating the app
+## Configure Heroku
+
+In the following sections you will find a detailed description of the whole 
+configuration necessary to deploy the app to Heroku.
+
+### TLDR; Use the scripts
+
+Most of the steps are automated by the script `prepare_heroku.sh` in the 
+repository.
+
+```sh
+./prepare_heroku.sh <unique-name> <region>
+```
+
+The `<unique-name>` must be replaced with a unique name, since it will be part
+of the application's URL `https://<unique-name>.herokuapp.com/`. The `<region>`
+must be either `eu` or `us`.
+
+### Creating the app
 
 ```sh
 heroku apps:create <unique-name> --region eu
 ```
 
-The `<unique-name>` must be replaced with a unique name, since it will be part
-of the application's URL `https://<unique-name>.herokuapp.com/`. Also the
-`region` flag is optional, but if it was not set, the default region (US) will
-be used.
+As mentioned in the last section, the `<unique-name>` must be replaced with a 
+unique name. Also the `region` flag is optional, but if it was not set, the 
+default region (US) will be used.
 
-## Postgres
+### Postgres
 
 To use Postgres in Heroku you need to add the plugin first. This command will
 also set the environment variable `DATABASE_URL` which is needed by the
@@ -62,7 +79,7 @@ heroku config:set PLATFORM=HEROKU
 Setting this environment varaible will also configure the application's logger
 which is done in the blog post by setting  the variable `LOG_TO_STDOUT`!
 
-## Setting other environment variables
+### Setting other environment variables
 
 The following code block contains all other environment variables necessary to
 run the application:
@@ -73,9 +90,14 @@ heroku config:set INITIAL_ADMIN_PW=<password_of_your_choice>
 
 ### run the flask commands from Procfile
 heroku config:set FLASK_APP=myfestival.py
+
+### set secret key
+heroku config:set SECRET_KEY=<random string, that is hard to guess> 
 ```
 
-## Deployment
+To set the `SECRET_KEY` it is recommended, to use any random string generator.
+
+### Deployment
 
 During preparations a specific version tag has been checked out from the
 repository. In order to deploy the app, the repository must be on a branch,
