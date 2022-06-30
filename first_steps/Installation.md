@@ -47,6 +47,8 @@ The `<unique-name>` must be replaced with a unique name, since it will be part
 of the application's URL `https://<unique-name>.herokuapp.com/`. The `<region>`
 must be either `eu` or `us`.
 
+After executing the script, you can continue with the [deployment](https://github.com/olk90/myfestival/wiki/Installation#deployment).
+
 ### Creating the app
 
 ```sh
