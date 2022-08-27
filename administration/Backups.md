@@ -1,5 +1,3 @@
-# Backups
-
 Regular backups are always in the best interest. The installation's owner can
 create backups manually. A backup here is generally a dump of the database
 written to a JSON file.

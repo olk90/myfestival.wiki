@@ -1,5 +1,3 @@
-# Registration Codes
-
 The owner of the instance is the only account with the permission to add or
 remove registration codes for new users. To generate new codes, click *Create
 new registration codes* on the admin page: 
