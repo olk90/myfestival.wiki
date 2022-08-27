@@ -10,6 +10,8 @@ This page will give a brief overview of the articles in this wiki.
 
 [Backups](https://github.com/olk90/myfestival/wiki/Backups)
 
+[Registration Codes](https://github.com/olk90/myfestival/wiki/Registration-Codes)
+
 ## First steps
 
 [Registration](https://github.com/olk90/myfestival/wiki/Registration)
