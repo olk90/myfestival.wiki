@@ -8,6 +8,8 @@ This page will give a brief overview of the articles in this wiki.
 
 [Installation](https://github.com/olk90/myfestival/wiki/Installation)
 
+[Backups](https://github.com/olk90/myfestival/wiki/Backups)
+
 ## First steps
 
 [Registration](https://github.com/olk90/myfestival/wiki/Registration)
