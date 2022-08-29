@@ -127,4 +127,4 @@ The Procfile triggers the creation of an inital admin account named `admin`. The
 initial password for this accound has been set in the environment variable
 `INITIAL_ADMIN_PW`. It is recommended, that you change this password immediately
 after the first login. The account's name might be changed as well. Find more
-information about that in the Account Management Guide (will be published soon).
+information about that in the [Account Management guide](https://github.com/olk90/myfestival/wiki/Account-Management).

@@ -5,7 +5,7 @@ written to a JSON file.
 As owner navigate to the Administration panel by clicking *Administration* in
 the upper bar of the main view. The panel consists of three actions. The second
 and the third are covered in this article. Registration codes are part of 
-[User and Account Management](https://github.com/olk90/myfestival/wiki/User-and-Account-Management).
+[Account Management](https://github.com/olk90/myfestival/wiki/Account-Management).
 
 [[/images/administration/admin_page.png]]
 
