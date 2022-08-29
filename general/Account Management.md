@@ -1,5 +1,3 @@
-> UNDER CONSTRUCTION!
-
 This article consists of three parts. First there is an explanation of the *User
 Access Levels*, that are necessary to access certain parts of this application.
 The second part is about all features related to your own user account. In the
