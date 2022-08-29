@@ -17,6 +17,8 @@ The app differentiates between three access levels:
    managing other user's rights and creating backups. In addition to that the
    owner has all rights, an admin has.
 
+The promotion or demotion of a user does require the access level *Owner*.
+
 ## Manage your Account
 
 There are several accound settings to be edited on your profile page:
@@ -44,4 +46,27 @@ your password and enable/disable 2 factor authentication.
 
 ## General User Management
 
-The features listed in this section are restricted to Admins and Owner only.
+The features listed in this section are restricted to Admins and Owner only. 
+
+### Forgotten Password
+
+The first and most important: If users have forgotten their password, an admin
+or the owner must reset the password on the corresponding user's profile page
+(*Reset password*):
+
+[[/images/account/owner_profile.png]]
+
+This will generate a 10-digit one time password. The user can enter this
+password to login in order to set a new password.
+
+### Suspending and Reactivating Accounts
+
+Regular users can suspend their own account only, but all users with ADMIN level
+or higher might also other users. A suspended account cannot be accessed by its
+owner but it still remains visisble to other users and internal dependencies
+will not be changed by suspending a user. A suspended user can be reactivated by
+an admin or the owner. 
+
+If a user shall be deleted permantly, the account has to be suspended first. **A
+deletion of a user will also delete all their dependencies and cannot be
+undone!**
