@@ -17,3 +17,5 @@ This page will give a brief overview of the articles in this wiki.
 [Registration](https://github.com/olk90/myfestival/wiki/Registration)
 
 [Account Management](https://github.com/olk90/myfestival/wiki/Account-Management)
+
+[Festival Management](https://github.com/olk90/myfestival/wiki/Festival-Management)
