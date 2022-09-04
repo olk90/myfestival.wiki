@@ -21,3 +21,5 @@ This page will give a brief overview of the articles in this wiki.
 [Account Management](https://github.com/olk90/myfestival/wiki/Account-Management)
 
 [Festival Management](https://github.com/olk90/myfestival/wiki/Festival-Management)
+
+[List Management](https://github.com/olk90/myfestival/wiki/List-Management)
